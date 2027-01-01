@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>SOC to detection engineer</title>
+<meta name="description" content="Interactive slides with quizzes, commands to type and cartoons, on the way from SOC analyst to detection engineer.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=JetBrains+Mono:wght@400;700&family=Mukta:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="home">
+  <header class="hero">
+    <div class="wrap">
+      <h1>SOC to detection engineer</h1>
+      <p id="sum"></p>
+      <div class="row">
+        <a class="btn" id="go" href="#"></a>
+        <button class="btn plain" id="review" type="button" hidden></button>
+        <input id="find" type="search" placeholder="Search all notes" aria-label="Search all notes" autocomplete="off">
+      </div>
+    </div>
+    <div id="street"></div>
+  </header>
+  <section id="found" class="wrap" hidden aria-live="polite"></section>
+  <div id="lines"></div>
+  <footer class="wrap">
+    <p><strong>Built with AI help.</strong> I add a deck here after I have studied it. Found a mistake? Please tell me. <a href="/">Back to the main site</a></p>
+    <p>Cartoons are original. Comics are by <a href="https://xkcd.com/license.html" target="_blank" rel="noopener">xkcd</a> (CC BY-NC 2.5). All names, addresses and logs in the examples are made up. Progress is saved in this browser only. <button id="reset" type="button">Reset progress</button></p>
+  </footer>
+</main>
+<div id="deck" hidden>
+  <div class="bar">
+    <a href="#home" id="back" aria-label="Back to the map">Map</a>
+    <strong id="name"></strong>
+    <span id="count" aria-live="polite"></span>
+  </div>
+  <div class="track" aria-hidden="true"><i id="fill"></i></div>
+  <div id="slides" tabindex="0"></div>
+  <nav class="step">
+    <button type="button" id="prev">Back</button>
+    <button type="button" id="next">Next</button>
+  </nav>
+</div>
+<script src="art.js"></script>
+<script src="decks/index.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
